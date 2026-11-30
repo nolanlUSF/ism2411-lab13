@@ -28,8 +28,22 @@ print("\nBig South Orders Preview:")
 print(big_south.head(5))
 
 # Exercise 5
-df['per unit'] = df['revenue'] / df['quantity']
+df['per_unit'] = df['revenue'] / df['quantity']
 print("\nUpdated DataFrame:")
 print(df.head())
 print("\nMean per-unit price:")
-print(df['per unit'].mean())
+print(df['per_unit'].mean())
+
+# Exercise 6
+print("\nUnique Regions:")
+print(df['region'].unique())
+print("\nRegion Counts:")
+print(df['region'].value_counts())
+
+#Exercise 7
+sales_subset = df[['region', 'product','revenue']]
+
+print("\nSales Subset Shape:")
+print(sales_subset.shape)
+print("\nSales Subset Preview:")
+print(sales_subset.head())
