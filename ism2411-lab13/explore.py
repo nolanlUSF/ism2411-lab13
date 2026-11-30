@@ -1,3 +1,9 @@
+# A boolean filter checks whether rows meet a certain condition and returns only where the condition is true. For example, Look through all 5000 orders and keep only the orders above $1000.
+# The difference between [] and [[]] is that [] returns one column as a series, whereas [[]] returns one column as a dataframe. This matters when deciding if you want multiple oclumns or keep the data in DataFrame format.
+# Pandas can handle large datasets and repeat operations quickly. It can filter through thousands of sales records in seconds.
+
+
+
 # Exercise 1
 import pandas as pd
 df = pd.read_csv("data/retail_sales.csv")
