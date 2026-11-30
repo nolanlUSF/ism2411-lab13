@@ -40,10 +40,13 @@ print(df['region'].unique())
 print("\nRegion Counts:")
 print(df['region'].value_counts())
 
-#Exercise 7
+# Exercise 7
 sales_subset = df[['region', 'product','revenue']]
 
 print("\nSales Subset Shape:")
 print(sales_subset.shape)
 print("\nSales Subset Preview:")
 print(sales_subset.head())
+
+# Exercise 8
+df.to_csv('data/explored.csv', index=False)
